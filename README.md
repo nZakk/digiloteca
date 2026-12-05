@@ -7,6 +7,8 @@ de doações e divulgação de eventos.
 O projeto foi desenvolvido como uma aplicação full stack, com backend em
 Spring Boot, frontend em React e persistência em PostgreSQL.
 
+![CI](https://github.com/nZakk/digiloteca/actions/workflows/ci.yml/badge.svg)
+
 ---
 
 ## 🎯 Objetivo
